@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">آسیا</string>
+    <string name="title_activity_main">آسیا</string>
+    <string name="package_name">ir.asia.shop</string>
+    <string name="custom_url_scheme">ir.asia.shop</string>
+</resources>

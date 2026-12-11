@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+html, body {
+  font-family: "Vazirmatn", system-ui, sans-serif;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(4deg); }
+}
+@keyframes wave {
+  0%, 100% { transform: rotate(0deg); }
+  20% { transform: rotate(18deg); }
+  40% { transform: rotate(-12deg); }
+  60% { transform: rotate(18deg); }
+  80% { transform: rotate(-6deg); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes slide {
+  from { right: -35%; }
+  to { right: 100%; }
+}
+html { scroll-behavior: smooth; }
+
+body { -webkit-tap-highlight-color: transparent; background: #e2e8f0; }
+.safe-top { padding-top: calc(env(safe-area-inset-top, 0px) + 0.75rem); }
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+@keyframes sheetIn {
+  from { transform: translateY(40px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.sheet-in { animation: sheetIn .25s ease both; }
+
+@media print {
+  body * { visibility: hidden; }
+  #print-area, #print-area * { visibility: visible; }
+  #print-area { position: absolute; top: 0; right: 0; left: 0; padding: 24px; }
+  .no-print { display: none !important; }
+  .sheet-in { animation: none !important; max-height: none !important; overflow: visible !important; transform: none !important; }
+  .fixed { position: static !important; background: none !important; }
+}
+.animate-float { animation: float 7s ease-in-out infinite; }
+.animate-wave { animation: wave 2.2s ease-in-out infinite; transform-origin: 70% 70%; display: inline-block; }
+.animate-fadeUp { animation: fadeUp .8s ease both; }

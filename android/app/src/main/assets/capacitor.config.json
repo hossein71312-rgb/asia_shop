@@ -1,0 +1,8 @@
+{
+	"appId": "ir.asia.shop",
+	"appName": "آسیا",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false
+	}
+}
